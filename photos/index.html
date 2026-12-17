@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>try{var t=localStorage.getItem('theme'),r=document.documentElement;if(t==='dmt'&&!r.hasAttribute('data-dmt'))t='dark';if(t==='light'||t==='dark'||t==='dmt')r.classList.add(t)}catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photography · Dollhouse Media Technologies</title>
+<meta name="description" content="Photography by David in Providence, Rhode Island: large format (4x5, 8x10), 35mm and 120 film and analog prints, with a small number of portrait commissions and events. Work includes photographs for Kendrick Lamar, The New Yorker, The New York Times and O’Reilly Media.">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="canonical" href="https://dollhousemediatech.com/photos/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dollhouse Media Technologies">
+<meta property="og:title" content="Photography · Dollhouse Media Technologies">
+<meta property="og:description" content="Large format (4x5, 8x10), 35mm and 120 film and analog prints, with a small number of portrait commissions and events.">
+<meta property="og:url" content="https://dollhousemediatech.com/photos/">
+<meta property="og:image" content="https://dollhousemediatech.com/photos/media/kendrick-lamar-2013-01.jpg">
+<meta property="og:image:width" content="1800">
+<meta property="og:image:height" content="1191">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../site.css">
+<style>
+  .lead { font-size: clamp(1.3rem, 2.4vw, 2rem); font-weight: 700; color: var(--text) !important; letter-spacing: -0.02em; line-height: 1.25; max-width: 30ch; }
+  .intro p:not(.lead), .commissions p { max-width: 65ch; }
+
+  /* ── Portfolio: one wide frame, then two stacked beside a tall one ── */
+  .gallery { display: grid; grid-template-columns: minmax(0, 9fr) minmax(0, 8fr); gap: clamp(12px, 1.6vw, 20px); }
+  .gallery figure { margin: 0; display: flex; flex-direction: column; min-width: 0; }
+  .gallery img { display: block; width: 100%; height: auto; background: var(--rule); }
+  .gallery figcaption { margin-top: 0.6rem; font-size: 0.85rem; color: var(--text-secondary); transition: color 0.4s ease; }
+  .gallery figcaption a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em; }
+  .gallery .wide { grid-column: 1 / -1; }
+  .gallery .tall { grid-column: 2; grid-row: 2 / span 2; }
+  /* The tall frame fills the height of the two beside it */
+  .gallery .tall img { flex: 1 1 0; min-height: 0; object-fit: cover; object-position: 50% 40%; }
+
+  @media (max-width: 700px) {
+    .gallery { grid-template-columns: 1fr; }
+    .gallery .tall { grid-column: auto; grid-row: auto; }
+    .gallery .tall img { flex: none; }
+  }
+
+  .content p a.cta { text-decoration: none; }
+  .cta { display: inline-block; font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+  .cta::after { content: " \2192"; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Photography",
+  "url": "https://dollhousemediatech.com/photos/",
+  "description": "Large format (4x5, 8x10), 35mm and 120 film and analog prints, with a small number of portrait commissions and events.",
+  "publisher": { "@type": "Organization", "name": "Dollhouse Media Technologies", "url": "https://dollhousemediatech.com/" }
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="page">
+
+  <nav class="sub-topbar">
+    <a href="/" class="home-link"><strong>D</strong>/<strong>M</strong>/<strong>T</strong></a>
+    <span class="sep">/</span>
+    <span class="crumb">Photography</span>
+  </nav>
+
+  <hr>
+
+  <main id="main" class="content">
+    <section class="section intro">
+      <h1>Photography</h1>
+      <p class="lead">One sheet of film at a time.</p>
+      <p>I picked up a film camera in the late nineties and haven&rsquo;t put it down.</p>
+      <p>My work includes photographs for Kendrick Lamar, The New Yorker, The New York Times and O&rsquo;Reilly Media.</p>
+      <p>Now I&rsquo;m slowing down. Large format, 4x5 and 8x10. 35mm. 120. Prints made by hand.</p>
+      <p>Digital only by rare exception. I&rsquo;d prefer a darkroom to a screen.</p>
+    </section>
+
+    <hr>
+
+    <section class="section" aria-labelledby="work-heading">
+      <h2 class="section-label" id="work-heading">Earlier work</h2>
+      <!-- TODO(owner): add recent 4x5 work and scans of prints here; everything below is digital -->
+      <div class="gallery">
+        <figure class="wide">
+          <img src="media/kendrick-lamar-2013-01.jpg" alt="Kendrick Lamar on stage in a black hooded sweatshirt, eyes closed, holding a microphone to his mouth with one arm raised behind his head, crossed by bars of white light." width="1800" height="1191">
+          <figcaption>Kendrick Lamar, Columbus, Ohio, 2013</figcaption>
+        </figure>
+        <figure>
+          <img src="media/club-drosselmeyer.jpg" alt="A performer in a red sequined gown and a wire headdress sweeps her arms wide on a ballroom floor, a fur stole in one hand, while an emcee in white tie sings at a microphone and a big band plays on the stage behind her." width="1800" height="1200" loading="lazy">
+          <figcaption>Club Drosselmeyer</figcaption>
+        </figure>
+        <figure class="tall">
+          <img src="media/fountain-2009.jpg" alt="A person in yellow sunglasses, rolled jeans and white shoes sits on the edge of the fountain in Washington Square Park, chin resting on one hand, with spray falling behind." width="1205" height="1800" loading="lazy">
+          <figcaption>Washington Square Park, New York, 2009. <a href="https://www.newyorker.com/books/page-turner/alas-poor-hipster-we-knew-ye-well">Published in The New Yorker</a></figcaption>
+        </figure>
+        <figure>
+          <img src="media/roflthing-2009.jpg" alt="A packed club audience, seated and laughing, all looking toward a stage out of frame." width="1800" height="1205" loading="lazy">
+          <figcaption>The audience at ROFLThing, New York, 2009. <a href="https://archive.nytimes.com/bits.blogs.nytimes.com/2009/01/25/roflthing-draws-the-internet-celebrities/">Published in The New York Times</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <hr>
+
+    <section class="section commissions" aria-labelledby="commissions-heading">
+      <h2 class="section-label" id="commissions-heading">Commissions</h2>
+      <p>A small number of portraits, on large format film. Now and then, an event.</p>
+      <p>If you&rsquo;d like to be one of them, I&rsquo;d like to hear from you.</p>
+      <p><a class="cta" href="mailto:info@dollhousemediatech.com?subject=Photography">Write to me</a></p>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span class="footer-location">Providence, Rhode Island</span>
+      <span class="footer-copy">&copy; 2024&ndash;2026 <strong>D</strong>ollhouse <strong>M</strong>edia <strong>T</strong>echnologies</span>
+    </div>
+  </footer>
+
+</div>
+
+<aside class="mode-switcher" aria-label="Color theme">
+  <button type="button" data-mode="light">Light</button>
+  <button type="button" data-mode="dark">Dark</button>
+</aside>
+
+<script src="/site.js" defer></script>
+</body>
+</html>
