@@ -5,12 +5,12 @@
 <script>try{var t=localStorage.getItem('theme'),r=document.documentElement;if(t==='dmt'&&!r.hasAttribute('data-dmt'))t='dark';if(t==='light'||t==='dark'||t==='dmt')r.classList.add(t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dollhouse Media Technologies · Recording studio &amp; audio software, Providence RI</title>
-<meta name="description" content="Dollhouse Media Technologies is David’s one-person creative technology studio in Providence, Rhode Island: TenTen, a glitchy pitch shifter plugin; BlackBox Audio Recorder for macOS; small-batch hardware for servicing MCI JH-500 series consoles; and a recording studio.">
+<meta name="description" content="Dollhouse Media Technologies is David’s one-person creative technology studio in Providence, Rhode Island: TenTen, a glitchy pitch shifter plugin; BlackBox Audio Recorder for macOS; small-batch hardware for servicing MCI JH-500 series consoles; a recording studio; and large format photography.">
 <link rel="canonical" href="https://dollhousemediatech.com/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Dollhouse Media Technologies">
 <meta property="og:title" content="Dollhouse Media Technologies">
-<meta property="og:description" content="Dollhouse Media Technologies is David’s one-person creative technology studio in Providence, Rhode Island: TenTen, a glitchy pitch shifter plugin; BlackBox Audio Recorder for macOS; small-batch hardware for servicing MCI JH-500 series consoles; and a recording studio.">
+<meta property="og:description" content="Dollhouse Media Technologies is David’s one-person creative technology studio in Providence, Rhode Island: TenTen, a glitchy pitch shifter plugin; BlackBox Audio Recorder for macOS; small-batch hardware for servicing MCI JH-500 series consoles; a recording studio; and large format photography.">
 <meta property="og:url" content="https://dollhousemediatech.com/">
 <meta property="og:image" content="https://dollhousemediatech.com/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -28,7 +28,7 @@
   "url": "https://dollhousemediatech.com/",
   "email": "info@dollhousemediatech.com",
   "image": "https://dollhousemediatech.com/og-image.png",
-  "description": "Dollhouse Media Technologies is David’s one-person creative technology studio in Providence, Rhode Island: TenTen, a glitchy pitch shifter plugin; BlackBox Audio Recorder for macOS; small-batch hardware for servicing MCI JH-500 series consoles; and a recording studio.",
+  "description": "Dollhouse Media Technologies is David’s one-person creative technology studio in Providence, Rhode Island: TenTen, a glitchy pitch shifter plugin; BlackBox Audio Recorder for macOS; small-batch hardware for servicing MCI JH-500 series consoles; a recording studio; and large format photography.",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Providence",
@@ -36,7 +36,7 @@
     "addressCountry": "US"
   },
   "areaServed": "Providence, Rhode Island",
-  "knowsAbout": ["Audio plugins", "Audio software", "MCI JH-500 console repair", "Recording studio", "Interactive installations"]
+  "knowsAbout": ["Audio plugins", "Audio software", "MCI JH-500 console repair", "Recording studio", "Interactive installations", "Large format photography"]
 }
 </script>
 <style>
@@ -384,6 +384,12 @@
     .site-nav {
       justify-content: flex-start;
     }
+
+    /* four links have to fit a 320px screen */
+    .site-nav ul {
+      flex-wrap: wrap;
+      gap: 6px 12px;
+    }
   }
 </style>
 </head>
@@ -397,6 +403,7 @@
     <ul>
       <li><a href="#made-here">Made here</a></li>
       <li><a href="#studio">Studio</a></li>
+      <li><a href="/photos/">Photos</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </nav>
@@ -526,6 +533,27 @@
         <p class="product-description">My studio in Providence is mostly for my own work. It isn&rsquo;t a room for hire, but now and then I take on a project with an artist whose music I connect with. If you think that&rsquo;s you, send me a note and a link to your music.</p>
         <div class="product-links">
           <a class="product-link" href="mailto:info@dollhousemediatech.com?subject=Studio%20project">Tell me about your project</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- Photography -->
+  <section class="section" id="photography" aria-labelledby="photography-heading">
+    <h2 class="section-label" id="photography-heading">Photography</h2>
+    <div class="entry entry--plain">
+      <div class="entry-head">
+        <p class="entry-lede">One sheet of film at a time.</p>
+      </div>
+      <div class="entry-body">
+        <a href="/photos/" tabindex="-1" aria-hidden="true"><img class="product-shot" src="/photos/media/kendrick-lamar-2013-01.jpg" alt="" width="1800" height="1191" loading="lazy"></a>
+        <p class="product-description">I picked up a film camera in the late nineties and haven&rsquo;t put it down. My work includes photographs for Kendrick Lamar, The New Yorker, The New York Times and O&rsquo;Reilly Media.</p>
+        <p class="product-description">Now I&rsquo;m slowing down. Large format, 4x5 and 8x10. 35mm. 120. Prints made by hand. Digital only by rare exception. I take a small number of portrait commissions and, now and then, an event.</p>
+        <div class="product-links">
+          <a href="/photos/" class="product-link">See the photographs</a>
+          <a href="mailto:info@dollhousemediatech.com?subject=Photography" class="product-link">Ask about a commission</a>
         </div>
       </div>
     </div>
